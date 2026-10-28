@@ -12,7 +12,7 @@ grounds for disqualification).
 |---|---|---|---|
 | `concept-a-warm.webp` | concept, the chosen direction | nothing | reference only; also the style reference for the four production images |
 | `concept-b-tycoon.webp`, `concept-c-clean.webp` | concepts not chosen | nothing | reference only |
-| `art-hero.webp` | production | `hero-yard.webp` | resized to 2000 px wide, WebP quality 80 |
+| `art-hero.webp` | production | `hero-yard.webp` | **G5d WP0 (Oct 28):** cropped to x 670 to 1740 of the 2400 px original (the fence, bushes and sky between the dogs; no figures), WebP quality 82. The G5c crop shipped all four dogs; the poodle at the right has two heads and the golden a doubtful foreleg, so no dog stays in the fallback header. Three clean passes on the cropped file (sha `cf71a19dc0e0`): the main thread, Astra and Sonnet, Oct 28 |
 | `art-gm.webp` | production, three poses | `gm-standing.webp`, `gm-thinking.webp`, `gm-presenting.webp` | cut into thirds, faint alpha below 40 dropped, specks under 0.4% of the figure removed, trimmed, scaled to at most 420 px, WebP quality 85 (`Tools/Agent/cut_sprites.py`) |
 | `art-sprites.webp` | production, a 5 × 2 sheet | `dog-golden`, `dog-collie`, `dog-corgi`, `dog-poodle` (and each `-nap`), `crew-ball`, `crew-mop` (`.webp`) | cut on the grid, faint alpha below 40 dropped, specks under 3% of the figure removed, trimmed, scaled to at most 220 px, WebP quality 85 (`Tools/Agent/cut_sprites.py`) |
 | `art-yard.webp` | production | `yard.webp` | resized to 1400 px wide, WebP quality 80 |

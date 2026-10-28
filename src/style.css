@@ -201,10 +201,10 @@ img { max-width: 100%; }
 /* ---------- The hero: the yard across the top, the title in its calm centre, the round as a badge ---------- */
 .hero {
   position: relative;
-  /* 170 px at 1366 wide; the crop keeps every dog whole above the fade and the sky and fence calm behind the title. */
+  /* 170 px at 1366 wide. The fallback hero (G5d WP0) is the yard's calm middle: fence, bushes and sky, no figures. */
   height: clamp(150px, 12.45vw, 240px);
   overflow: hidden;
-  background: #cfe6f4 url('./assets/art/hero-yard.webp') center 54% / cover no-repeat;
+  background: #cfe6f4 url('./assets/art/hero-yard.webp') center 43% / cover no-repeat;
 }
 .hero::after {
   /* The grass fades into the page. */

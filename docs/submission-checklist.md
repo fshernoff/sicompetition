@@ -156,8 +156,8 @@ on camera.
 | 3:20–3:50 | Safety and spread: no data, no accounts, one URL, any teacher; what changes for regionals | Screen recording, Fred's voice |
 | 3:50–4:00 | Title card, repo and game links, credits | Title card |
 
-- [ ] Script and narration (Claude drafts from the PDF's Summary; Fred edits and records).
-- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own).
+- [ ] Script and narration (Claude drafts from the PDF's Summary; Fred edits and records). Draft: `docs/submission/video-script.md` (Oct 30; about 489 words, 3:16 spoken; segments 5 and 6 wait for the evidence); how to record: `docs/submission/video-howto.md`.
+- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own). `npm run record` makes six of the eight (Oct 30, `Temp/video/`); 05 and 06 wait for the evidence.
 - [ ] Edit, under 4:00 and 300 MB, horizontal. (Fred, or whoever edits; credit them)
 - [ ] Upload to a no-password link; test it in a private window on several kinds of computer (the Mac, a
   Chromebook, a Windows machine, a phone): the rules put that on the team. (Fred)
@@ -174,7 +174,7 @@ on camera.
 | Next Steps | 1 | Answers the four prompts: three more weeks; what changes for regionals (a second AI employee so sales sells what operations cannot deliver; a second class or school; a guide for non-business classes; what Fred would show live); what makes it fully deployable (already one URL: say what remains, e.g. a teacher's class view); what would show full viability (more classes, a comparison group) | Claude, Fred decides |
 | References and Acknowledgements | 1 | The readings actually opened (`docs/lesson/debrief-readings.md` Sources); every resource used for the tool and for the submission, so the SI disclosure (Claude Code, Codex/GPT-6-Astra, GPT image with provenance) and the libraries and fonts; anyone who filmed or edited | Claude, Fred verifies each source |
 
-- [ ] Draft, then Fred's edit; every number traced to section 3's output. (Claude, Fred)
+- [ ] Draft, then Fred's edit; every number traced to section 3's output. (Claude, Fred) The data-free sections are drafted (Oct 30, `docs/submission/narrative.md`; `npm run submission:pdf` builds `Temp/submission/narrative.pdf`, 10 of 11 pages, every rule checked; Fred's placeholders are highlighted).
 - [ ] 12-point or larger, 10 pages plus the title page, under 30 MB, sections in the required order, the school on the
   title page. (Claude checks the file; Fred approves)
 - [ ] Sources opened by Fred before they are cited. (Fred)

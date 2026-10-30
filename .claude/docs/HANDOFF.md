@@ -59,6 +59,10 @@ triaged, 15 findings). Read it, then `.claude/docs/reviews/g5d-directions.md`.
   `[[EVIDENCE: …]]`) with `npm run submission:pdf` building and checking the PDF; WP-V writes the 4:00 video script
   (`docs/submission/video-script.md`), `npm run record` (1080p clips with a recording-only cursor, to `Temp/video/`)
   and a how-to for Fred's narration. The evidence-dependent parts wait for Dec 5–8.
+  Done (Oct 30, `submission` at the tray-scroll fix): the narrative draft (10 of 11 pages, 48 placeholders: FRED 33,
+  EVIDENCE 12, DRAFT LAST 2, VIDEO URL 1), the script (489 words, 3:16), six clips. A product fix on this branch, not
+  yet live: the tray's learning curve and hidden rules scrolled under the sticky bar (`#rules, #learning`
+  scroll-margin). Next: Fred's edit of the drafts and his placeholders; the evidence Dec 5–8.
   - Gotchas: an Agent `isolation: worktree` starts from `main` (reset it to `g5d-look`); zsh does not split `$LIST`;
     a defect in the ledger closes only by the same reader's later clean pass on the same bytes.
 - **Owner preferences this session:** no lists of questions (memory `feedback-no-quizzing`); act on his calls.

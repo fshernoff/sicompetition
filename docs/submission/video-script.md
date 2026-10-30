@@ -201,7 +201,7 @@ AI tool." (13 words) can replace the incidents sentence; there is not room for b
 ## 8. Title card (3:50–4:00)
 
 **Clip:** `08-title-card.mp4`, 10.0 s, from `docs/submission/title-card.html`: Reward the Pack; Fredric Shernoff ·
-Jupiter High School; AP Business with Personal Finance · Presidential SI Challenge, educator track; the game,
+Jupiter High School; AP Business with Personal Finance · Presidential SI Challenge, Educator Category; the game,
 https://fshernoff.github.io/sicompetition/ ; the code, https://github.com/fshernoff/sicompetition ; "Made with Claude
 Code, the Codex CLI and GPT image; see the narrative's References."
 

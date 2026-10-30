@@ -54,6 +54,11 @@ triaged, 15 findings). Read it, then `.claude/docs/reviews/g5d-directions.md`.
 - **Next:** the owner's gate on his devices (Mac, Chromebook incl. a normal 1366 × 640 window and `?pilot=20` and
   Round 3, the projector's back row) before the Nov 5 freeze; then WP5's submission rows (the disclosure in the
   checklist's Approach and References); G6 after the Nov 9 pilot takes round 4's mediums.
+- **The submission drafts (Oct 30, branch `submission` from `main` at 0b33197; the owner said yes):** WP-N drafts the
+  Project Narrative's data-free sections (`docs/submission/narrative.md`, placeholders `[[FRED: …]]` and
+  `[[EVIDENCE: …]]`) with `npm run submission:pdf` building and checking the PDF; WP-V writes the 4:00 video script
+  (`docs/submission/video-script.md`), `npm run record` (1080p clips with a recording-only cursor, to `Temp/video/`)
+  and a how-to for Fred's narration. The evidence-dependent parts wait for Dec 5–8.
   - Gotchas: an Agent `isolation: worktree` starts from `main` (reset it to `g5d-look`); zsh does not split `$LIST`;
     a defect in the ledger closes only by the same reader's later clean pass on the same bytes.
 - **Owner preferences this session:** no lists of questions (memory `feedback-no-quizzing`); act on his calls.

@@ -18,6 +18,7 @@
     "sim": "node src/sim/cli.ts",
     "e2e": "playwright test",
     "capture": "node e2e/capture.ts",
+    "record": "node e2e/record.ts",
     "shots": "node e2e/shots.ts",
     "perf": "node e2e/perf.ts",
     "calibrate": "node src/sim/calibrate.ts",

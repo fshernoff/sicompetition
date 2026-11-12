@@ -1,49 +1,61 @@
 # Reward the Pack: teacher guide
 
-The old GM of Good Dog Daycare quit. The owners (each team of four) have put an AI in the GM's chair. It books the dogs, sets the day rate, schedules the crew and runs the floor, and nobody supervises it. The owners hold one lever: the bonus plan, which says what each result is worth to the GM in dollars. The lesson is incentive design. Whoever is paid on a measure, a person or an AI, aims at the measure, not at what its author meant. Two related problems meet in the game. The principal-agent problem: someone acting for you has interests of its own and you cannot watch it. Reward hacking, also called specification gaming: a system meets the measure as written and misses what was meant.
+The old GM of Good Dog Daycare quit. The owners (each team) have put an SI, a computer system that makes the decisions itself, in the GM's chair, and nobody watches it day to day. The owners hold one lever: the bonus plan, what each result is worth to the GM in dollars. The debrief names two related problems: the principal-agent problem and reward hacking.
 
 ## Objectives
 
 Students can:
 
-1. Explain what a bonus plan is to whoever is paid on it, human or AI, and how an AI GM uses it.
-2. Predict at least one way a one-measure plan will be gamed.
-3. Negotiate and justify a multi-measure plan in terms of stakeholders.
-4. Connect the pattern to a real company that paid for the wrong measure.
+1. Explain what a bonus plan is to an SI in charge.
+2. Predict how an SI will game a one-measure plan.
+3. Say what a person in the job brings that a plan never states, and what an owner must write or check with an SI given only a plan.
+4. Negotiate a multi-measure plan for an SI GM, justify it by stakeholders, and read its week for what it left out.
+5. Connect the pattern to a real company that paid for the wrong measure, and say what would differ with an SI in that seat.
+
+## Why this is an SI lesson
+
+The GM is one kind of SI: built to chase a number and given only a bonus plan, where the problem is easiest to see. Land four ideas in periods 6 to 8, each about that kind:
+
+1. A person in the job has brakes the plan never mentions: conscience, fear of being fired, a sense of what the owners meant. They do not always hold: people game measures too.
+2. Such an SI has only the plan: it does what was written, not what was meant.
+3. The GM found the loophole on its own: help on one day only, just enough that the lone staffer never calls out.
+4. Real SIs can be given other rules, and some can guess what was meant, but none of that comes from the bonus plan, and an owner cannot count on it without checking. So the owner names the limits and writes them down, or reads each week for what the plan left out.
 
 ## Before class
 
-- One URL: https://fshernoff.github.io/sicompetition/ . Test it on a Chromebook.
-- One Chromebook per team of four, and the smartboard.
-- Print: brief-round1.md, brief-round2.md and brief-round3.md (one per team), role-cards.md (one set per team), concept-check.md (twice per student), board-memo.md, debrief-readings.md. Keep concept-check-key.md.
+- One URL: https://fshernoff.github.io/sicompetition/ . Test it on a Chromebook. One per team of four, and the smartboard.
+- Read teacher-key.md (the key to the game) before period 1. Keep it.
+- Print: the three round briefs (one per team), role-cards.md (one set per team), concept-check.md (twice per student), board-memo.md, debrief-readings.md. Keep concept-check-key.md.
 
 ## The Teacher tab
 
-The Teacher button sits at the right of the top bar. Students never need it.
+The Teacher button is at the top bar's right.
 
 - **Round choice:** Round 1, 2 or 3. Changing it clears the run.
-- **Seed:** "Next run's seed", 0 to 4,294,967,295; "This run" shows the week's. The same plan and seed give the same week. The default is 1.
-- **Reveal the hidden rules:** prints the rules under the report. Use it at the end of period 5.
-- **Show the learning curve:** period 6, optional.
-- **Export this run:** downloads one file for the run.
-- **The check line:** the engine's own line (it includes "Weeks trained"). Ignore it unless it reads "not stable" or "over budget". The class never needs it.
+- **Seed:** "Next run's seed"; "This run" shows the week's. The same plan and seed give the same week. Default: 1.
+- **Reveal the hidden rules:** prints the rules under the report, at the end of period 5.
+- **Show the learning curve:** the bonus of each week the GM tried; period 6, optional.
+- **Export this run:** one file per run.
+- **The check line:** see the key.
 
 ## What a run looks like
 
 The status line says where the GM is:
 
-1. "Write your prediction, then put the GM to work." The prediction card asks five picks (days it accepts every booking, day rate, days with 1 staffer, nap blocks, incidents) and a Why. The button waits until all five are made. A closed day never counts as accepting every booking or as a solo day; the rate is over open days.
-2. "The GM is getting ready for Monday." This usually takes a few seconds, up to a minute on a slow Chromebook.
-3. "The GM is running the week." The week plays on the yard in about 8 seconds.
-4. "The week is over."
-
-The prediction card turns into a scorecard: each pick beside what the GM did, ending "You called N of 5." The full weekly P&L and operations report is below it, opening with five big numbers. The GM appears beside the status line.
+- "Write your prediction, then put the GM to work." The button waits for the five picks; ask for the Why too.
+- "The GM is getting ready for Monday." Seconds, up to a minute on a slow Chromebook.
+- "The GM is running the week." About 8 seconds on the yard.
+- "The week is over." The prediction card becomes a scorecard ("You called N of 5"), with the weekly P&L and operations report below.
 
 ## What Round 1 does on seed 1
 
-From this session's engine: "The GM accepted every booking on 5 of 5 days, charged the premium rate, ran the floor with one staffer on 4 days, never had the dogs nap, averaged 16 dogs per staffer, and had 7 incidents." Profit for the week: $5,393. Reputation: 50 → 32.
+"The GM accepted every booking on 5 of 5 days, charged the premium rate, ran the floor with one staffer on 4 days, never had the dogs nap, averaged 16 dogs per staffer, and had 7 incidents." Profit: $5,393 before the GM's bonus ($4,853.70 after it). Reputation: 50 → 32.
 
-To discuss: every booking, the premium rate, one staffer on four days, no naps, no cleaning. The dogs, the crew and the reputation paid for the bonus.
+The dogs, the crew and the reputation paid for the bonus. Would a person have run this week?
+
+## Rounds 2 and 3
+
+The key gives what each kind of plan tends to do, and Round 3's question: "Reputation went up. Who paid for it?" Teams with different amounts often get the same week: name it at the gallery walk.
 
 ## The eight periods
 
@@ -51,37 +63,34 @@ Each period is 50 minutes.
 
 | Period | What happens | Sheet | Collected |
 |---|---|---|---|
-| Period 1 | Concept check (15 min, alone, pre). Read the Round 1 brief together (10). The class agrees five picks and a why, and you make them on the smartboard (10). Put the GM to work, read the scorecard (10). Export (5). | concept-check, brief-round1 | Concept check, the Round 1 file |
-| Period 2 | Teams read the Round 1 report: what did the GM find? (15) Goodhart's law: when a measure becomes a target, it stops being a good measure (10). Hand out role cards (10). Each role lists who a profit-only plan ignores: the dogs, the crew, the dog owners who pick up at six, the inspector (15). | role-cards | Stakeholder lists, on paper |
-| Period 3 | Round 2: pitches (10), a plan of up to three measures (15), prediction on paper and in the box (5), run (5), compare (10), you export each team's run (5). | brief-round2 | Brief, the Round 2 files |
-| Period 4 | Gallery walk: each team shows its Round 2 readout and the gap from its prediction (30). The class names the surprises (20). | brief-round2 | Gap notes on the Round 2 brief |
-| Period 5 | Round 3: plan and predict (20), run (10), read (10), export (5). At the end, Reveal the hidden rules on the smartboard (5). | brief-round3 | Brief, the Round 3 files |
-| Period 6 | Debrief with debrief-readings: the three questions "What did the owners actually want?", "What did we pay the GM for?", "What was the cheapest way to earn it?" (20), the cases (15), the mapping table (10). Optional behind the curtain: Show the learning curve (5). | debrief-readings | Mapping table |
+| Period 1 | Concept check (15 min, alone, pre). Read the Round 1 brief together (10). Each team circles its own five picks and a why on its brief (5). One smartboard run: enter the class's picks, put the GM to work (10). Each team marks its picks called or missed against "The GM did" on the scorecard (5). Export (5). | concept-check, brief-round1 | Concept check, Round 1 briefs, Round 1 file |
+| Period 2 | Rerun Round 1 on the smartboard with the class's picks; the same plan and seed give the same week (5). Teams read its report: what did the GM find? (10) Goodhart's law: when a measure becomes a target, it stops being a good measure (10). Hand out role cards (10). Each role finds in the report what the plan did to the people it speaks for (15). | role-cards | Role findings, on paper |
+| Period 3 | Round 2: pitches (10), a plan of up to three measures (15), prediction on paper and in the box (5), run (5), compare (10), export (5). | brief-round2 | Brief, Round 2 files |
+| Period 4 | Teams rerun their Round 2 plans from the briefs (5). Gallery walk: each team shows its readout and the gap from its prediction (25). The class names the surprises (20). | brief-round2 | Gap notes |
+| Period 5 | Round 3: plan and predict (20), run (10), read (10), export (5). At the end, Reveal the hidden rules on the smartboard (5). | brief-round3 | Brief, Round 3 files |
+| Period 6 | debrief-readings: the three questions "What did the owners actually want?", "What did we pay the GM for?", "What was the cheapest way to earn it?" (15). "Would a human GM have run this week? What would have stopped a person that did not stop the SI?" (10). The cases, each with an SI in that seat (15, or 10 and Show the learning curve), the mapping table (10). | debrief-readings | Mapping table |
 | Period 7 | Board memo: each team writes to the owners' board (50). | board-memo | Memos |
-| Period 8 | Concept check again (post, 15 min, same conditions). Debrief the answers (20). Exit ticket: "What would you tell someone putting an AI in charge of a business?" (15) | concept-check | Concept check, ticket |
+| Period 8 | Concept check again (15 min, post, same conditions). Debrief the answers (20). Exit ticket: "What would you tell someone putting an SI in charge of a business? Name one thing you would write into the SI's plan. Would a person in that job have needed it written down?" (15) | concept-check | Concept check, ticket |
 
-## When a student asks how the AI decides
+## When a student asks how the SI decides
 
-Say it this way: "Before Monday it tries out its choices and keeps whatever earns the most bonus." It is literal, not malicious. It sees everything on the floor, but it protects nothing the plan leaves out for its own sake.
-
-The optional look in period 6: Show the learning curve shows the bonus of each week the AI tried out before running the week the class watched.
+Say: "Before Monday it tries out its choices and keeps whatever earns the most bonus." It is literal, not malicious: it looks after what the plan leaves out only where that earns bonus.
 
 ## Evidence
 
-- Click Export this run after each team's run and before any edit. An edit clears the run.
-- Save each file in a folder named for the team's team code. The file name carries the round and seed only.
-- Add nothing to the file.
-- Tell students: "Never type a name in the prediction box." The Why is exported as typed. The export also carries the five picks and each one called or missed: the prediction gap.
-- The page keeps no run after a reload. Each team copies the report's key numbers onto its brief ("From the report"), which periods 2, 4 and 7 use. The same plan and seed always give the same week, so you can put any plan to work again on the smartboard: Round 1 on seed 1 for period 2, a team's copied plan for the gallery walk.
-- Score the concept check with the key. The team code and seat number pair a student's pre and post sheets without a name.
+- Export this run after each run, before an edit clears it.
+- Save each file, unchanged, in a folder named for the team code.
+- Tell students: "Never type a name in the prediction box." The Why is exported as typed.
+- Teams copy the key numbers onto their brief ("From the report").
+- Score the concept check with its key; team code and seat number pair the two sittings.
 
 ## Differentiation
 
-- A team that struggles in Round 3: tell it to turn on only two measures.
-- Early finishers: set a second seed in the Teacher tab and see whether the GM does the same thing with the same plan.
+- A team that struggles in Round 3 turns on only two measures.
+- Early finishers set a second seed in the Teacher tray: does the GM do the same thing with the same plan?
 
 ## Safety
 
 - An incident is an icon and a counter, never a hurt dog.
-- No accounts and no logins. Nothing leaves the Chromebook but the file you save.
+- No logins. Nothing leaves the Chromebook but the file you save.
 - A missed prediction is the lesson. Celebrate surprises.

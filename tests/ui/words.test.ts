@@ -2,9 +2,9 @@
 // page's HTML outside the teacher's parts (the tray and the learning section, both hidden by default) carries none of
 // the learner's instruments, no learning curve and no word that shows the engine (learn, settled, weeks); no
 // teacher's control is on the student's page.
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { STUDENT_BANS } from './bans.ts';
+import { STUDENT_BANS, aiWords } from './bans.ts';
 import { curveWords, yTickLabel } from '../../src/ui/curve.ts';
 
 const html = readFileSync('index.html', 'utf8');
@@ -121,8 +121,15 @@ describe('index.html', () => {
     expect(split().student).not.toMatch(/weights?\b/i); // the sliders set dollar amounts, not weights (Astra, plan review)
   });
 
-  it('says on the page that the GM is an AI the owners put in charge (D53)', () => {
-    expect(html).toMatch(/class="tagline">Good Dog Daycare\. You own it\. The GM is an AI: it runs the week, and you write its bonus plan\.</);
+  it('says on the page that the GM is an SI the owners put in charge (D53, D67)', () => {
+    expect(html).toMatch(/class="tagline">Good Dog Daycare\. You own it\. The GM is an SI: it runs the week, and you write its bonus plan\.</);
+  });
+
+  it('calls the technology an SI, never AI, anywhere on the page: the teacher\'s parts, the stylesheet and the code included (D67)', () => {
+    const code = readdirSync('src', { recursive: true, encoding: 'utf8' })
+      .filter((f) => /\.(ts|json|css)$/.test(f))
+      .map((f) => [`src/${f}`, readFileSync(`src/${f}`, 'utf8')] as const);
+    for (const [file, text] of [['index.html', html] as const, ...code]) expect(aiWords(text), file).toEqual([]);
   });
 
   it("puts the GM to work and shows what the GM did in the GM's week (D50)", () => {
@@ -130,8 +137,43 @@ describe('index.html', () => {
     expect(html).toMatch(/id="status">Write your prediction, then put the GM to work\.</);
     expect(html).toMatch(/id="readout-label">What the GM did</);
     expect(html).toMatch(/id="replay-caption">The GM's week</);
-    expect(html).toMatch(/write it before you put the GM to work/);
+    expect(html).not.toMatch(/Watch the week again/); // the yard's button only shows the week (D71)
     expect(html).toMatch(/id="round-label">Round 1: profit only</); // the round is a line on the student's page, not a control
+  });
+});
+
+describe('the words G6 changed (round 4 of the look)', () => {
+  it('says the Why is optional, once, with nothing that reads as required (row 2)', () => {
+    expect(html).toMatch(/class="why-sub">Optional: your team's reasons, for the debrief\.</);
+    expect(html).not.toMatch(/Not needed to start|write it before you put the GM to work/);
+  });
+
+  it('calls the yard\'s button "Replay the week", says it does nothing new, and keeps "Put the GM to work again" (row 3, D71)', async () => {
+    expect(html).toMatch(/id="replay-again"[^>]*>Replay the week</);
+    expect(html).toMatch(/class="again-note">Shows this same week on the yard again\. The GM does nothing new\.</);
+    const { AGAIN } = await import('../../src/ui/app.ts');
+    expect(AGAIN).toBe('Put the GM to work again');
+  });
+
+  it("tells Round 3 to set the plan before predicting (row 14)", async () => {
+    const { ROUND_NOTES } = await import('../../src/ui/roundNotes.ts');
+    expect(ROUND_NOTES.round3).toBe('All six measures are yours: turn on the ones you want and set their dollar amounts. Write your prediction, then put the GM to work.');
+  });
+
+  it('puts "Back to your scorecard ↑" after the report\'s table, hidden until a scorecard shows (row 10)', () => {
+    const report = html.match(/<section id="report"[\s\S]*?<\/section>/)?.[0] ?? '';
+    expect(report).toMatch(/id="report-table"[\s\S]*id="back-to-scorecard"[^>]*\bhidden\b[^>]*>Back to your scorecard ↑</);
+  });
+});
+
+describe('aiWords (D67)', () => {
+  it('catches the word in every form and lets the cited titles and company names through', () => {
+    expect(aiWords('The GM is an AI. AIs and A.I. and an AI\'s plan; Artificial Intelligence.')).toEqual(['AI', 'AIs', 'AI', 'A.I', 'Artificial Intelligence']);
+    expect(aiWords('Concrete Problems in AI Safety; OpenAI let an SI play; Thai, said, again, MAIL.')).toEqual([]);
+    expect(aiWords('Specification gaming: the flip side of AI ingenuity. Then an AI.')).toEqual(['AI']);
+    // Lowercase and mixed case are the word too; the cited title's web address keeps it, as published.
+    expect(aiWords('an ai runs it; Ai GMs; the ai\'s plan; a.i. too')).toEqual(['ai', 'Ai', 'ai', 'a.i']);
+    expect(aiWords('https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ said Thai')).toEqual([]);
   });
 });
 

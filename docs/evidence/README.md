@@ -50,11 +50,31 @@ carries the round and the seed, and the file carries the plan, the five picks, t
 | `team_code` | `P2-C` |
 | `seat` | 1 to 4 |
 | `sitting` | `pre` or `post` |
+| `form` | `nov12` (the sheet revised on Nov 12) or `oct28` (the earlier sheet) |
 | `q1` to `q4` | 0 or 1 |
 | `q5` to `q8` | 0, 1 or 2 |
 
 A blank answer is a 0, entered as 0; a student absent from a sitting has no row. The total (out of 12), the class mean, the gain and the share scoring 2 on question 5 come
 from the evidence script (checklist section 3), not from the sheet.
+
+The items (`nov12`): the sheet first says, in one line, what an SI is (the Round 1 brief's words). Questions 1, 2, 5,
+6 and 7 are about an SI put in charge with a bonus plan and no other instructions (what its bonus plan is to it; a
+human manager swapped for an SI built to earn as much bonus as it can, on the same plan; predict how it games a
+warehouse's per-hour measure; an audit of a bakery's week, which number the plan did not pay for got worse and why the
+SI let it, so it measures reading a week for what the plan left out; what the owners should add to a gym's plan, and
+whether a person in that job would have needed it written down); 3, 4 and 8 are about people, the comparison (read a
+store's falling costs back to its plan; a measure that becomes a target; a hardware chain's staff paid on surveys,
+mapped with the debrief's three questions). No item uses the daycare or a case the readings teach, so a gain is not
+recall, though Question 7 is near transfer from the readings' salesperson case (signed deals, cancellations). Question 5 is still the one that predicts a gaming behaviour. A class that sat the `oct28` sheet as its
+pre-check sits it again as its post-check. Print that sheet and its key from commit `0b33197`, the last version a
+class could have sat (it says "AI"; later commits changed it):
+
+```
+git show 0b33197:docs/lesson/concept-check.md
+git show 0b33197:docs/lesson/concept-check-key.md
+```
+
+Compare a student's pre and post only within one form.
 
 ## The pilot notes
 

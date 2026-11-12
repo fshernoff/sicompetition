@@ -29,7 +29,7 @@ Every other repo under `/Users/fred/Programming` is read-only to a thread here. 
 | `docs/evidence/` | The evidence kit's templates: team codes, the folder layout, the concept-check score sheet, the pilot notes. The class's copies go in `Evidence/` (git-ignored). |
 | `docs/submission-checklist.md` | The Challenge submission, step by step: who does what by when, ticked with proof. |
 | `docs/submission/` | The Project Narrative's source and its images; `npm run submission:pdf` builds and checks the PDF. |
-| `docs/lesson/` | The nine printed sheets of the unit (BRIEF section 14): the teacher guide, the round briefs, the role cards, the concept check and its key, the memo, the readings. |
+| `docs/lesson/` | The ten printed sheets of the unit (BRIEF section 14): the teacher guide and the teacher's key, the round briefs, the role cards, the concept check and its key, the memo, the readings. |
 | `Tools/Agent/CODEX.md` | How to call Astra and what it is for. |
 
 ## Commands
@@ -43,9 +43,10 @@ npm run sim -- --episodes 200 --seed 1 --reward round1 --policy random   # headl
 npm run calibrate -- --episodes 100 --seed 1   # the Round 1 calibration ranking and margins (G1 acceptance 3)
 npm run pilot -- --seeds 20 --budget 60000     # the 20-seed learner check (G2 acceptance 2); ?pilot=20 on the page is the Chromebook version
 npm run pilot -- --seeds 5 --reward balanced   # any plan headless (a preset or a .json file): episodes to stable, stable, the outcome key
-npm run e2e        # the Playwright smoke against the built page (10 tests, about 55 s)
+npm run e2e        # the Playwright smoke against the built page (11 tests, about 55 s)
 npm run capture    # after a build: a 30-second recording of one Round 1 run in headless Chromium, to Temp/capture/
 npm run record     # after a build: the video's product clips at 1920 x 1080 with a recording-only cursor, to Temp/video/
+npm run sheets     # the ten lesson sheets as print-ready PDFs in Temp/sheets/, page counts checked against BRIEF 14
 npm run submission:pdf   # the Project Narrative from docs/submission/narrative.md, checked against the rules (-- --final fails on placeholders)
 ```
 
@@ -56,7 +57,9 @@ npm run submission:pdf   # the Project Narrative from docs/submission/narrative.
 - Tests first and seen failing; "0 tests" is not a pass. One test per hidden rule, named for the rule.
 - The numbers in code come from `src/world/config.default.json`, which matches `docs/BRIEF.md` section 6. Change
   the bible first, then the JSON, then the test.
-- The GM is an AI the owners put in charge, and "it" (D53); how it decides never shows on the student's screen.
+- The GM is an SI the owners put in charge, and "it" (D53, D67); how it decides never shows on the student's screen.
+- The technology is "SI", never "AI" (D67): "AI", "A.I.", "AIs" and "artificial intelligence" are banned on the page
+  and the sheets (`tests/ui/bans.ts`), except in cited titles and company names as published. SI is never expanded.
 - Words: GM, bonus plan, weekly P&L and operations report (readout), incident (an icon and a counter), crew, Good
   Dog Daycare. The GM's bonus is dollars, never points; the GM is put to work and is weeks into the job, never
   trained or practising; the student never sees the engine: no weeks counts, no curve, no "settled" (D45, D50). Never "injury", never "reward function" on the page.

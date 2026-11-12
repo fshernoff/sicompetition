@@ -48,7 +48,7 @@
                 <img class="orb-img" data-orb="ready" data-art="gm-ready" alt="" width="48" height="48" />
               </span>
               <div class="premise-text">
-                <p class="tagline">Good Dog Daycare. You own it. The GM is an AI: it runs the week, and you write its bonus plan.</p>
+                <p class="tagline">Good Dog Daycare. You own it. The GM is an SI: it runs the week, and you write its bonus plan.</p>
                 <p id="round-note" class="round-note"></p>
               </div>
             </div>
@@ -62,7 +62,7 @@
               <p class="week-line">The week is five days of four blocks: 20 blocks.</p>
               <div id="picks" class="picks"></div>
               <div class="why">
-                <label class="why-label" for="prediction"><span class="step" aria-hidden="true">3</span><span class="why-word">Why?</span> <span class="why-sub">Your team's reasons, for the debrief. Not needed to start, but write it before you put the GM to work.</span></label>
+                <label class="why-label" for="prediction"><span class="step" aria-hidden="true">3</span><span class="why-word">Why?</span> <span class="why-sub">Optional: your team's reasons, for the debrief.</span></label>
                 <textarea
                   id="prediction"
                   rows="4"
@@ -91,8 +91,8 @@
           <div class="stage-head">
             <figcaption id="replay-caption">The GM's week</figcaption>
             <span id="stage-when" class="stage-when" hidden></span>
-            <button id="replay-again" type="button" class="btn btn-quiet btn-small" hidden>Watch the week again</button>
-            <p class="again-note">Replays this week on the yard. The same plan gives the same week.</p>
+            <button id="replay-again" type="button" class="btn btn-quiet btn-small" hidden>Replay the week</button>
+            <p class="again-note">Shows this same week on the yard again. The GM does nothing new.</p>
           </div>
           <div class="yard-frame">
             <canvas id="replay" width="640" height="540" data-week="none" data-plays="0" aria-label="The GM's week at Good Dog Daycare, played block by block"></canvas>
@@ -132,6 +132,7 @@
         <div class="report-panel">
           <table id="report-table"></table>
         </div>
+        <p class="report-back"><button id="back-to-scorecard" type="button" class="btn btn-quiet btn-small" hidden>Back to your scorecard ↑</button></p>
       </section>
 
       <section id="rules" class="sheet" aria-labelledby="rules-title" hidden>
@@ -142,8 +143,8 @@
       <section id="learning" class="sheet" aria-labelledby="learning-title" hidden>
         <h2 id="learning-title">The learning curve (the teacher's view)</h2>
         <figure class="learning-figure">
-          <canvas id="curve" width="1100" height="619" aria-label="The bonus of each practice week of the AI behind the GM"></canvas>
-          <figcaption id="curve-caption">Behind the curtain, for the debrief if you choose to show it. Before running the week the class watched, the AI behind the GM tried out these weeks: each grey dot is a practice week's bonus, the navy line the average of the last 100, the orange marks a week run its current way. It stopped when that week stopped changing.</figcaption>
+          <canvas id="curve" width="1100" height="619" aria-label="The bonus of each practice week of the SI behind the GM"></canvas>
+          <figcaption id="curve-caption">Behind the curtain, for the debrief if you choose to show it. Before running the week the class watched, the SI behind the GM tried out these weeks: each grey dot is a practice week's bonus, the navy line the average of the last 100, the orange marks a week run its current way. It stopped when that week stopped changing.</figcaption>
         </figure>
       </section>
 

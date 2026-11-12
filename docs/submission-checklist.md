@@ -111,8 +111,8 @@ appears only as anonymous text or as a team's exported plans replayed on screen 
   - [x] The pilot notes sheet: `pilot-notes.md` (the wait per team, reading the report cold, confusions, words,
     timing, anything broken, one line a student said).
 
-**Done since Oct 30, as of Nov 12** (Claude, on the branches named; none is merged to `main` yet, which is Fred's
-call):
+**Done since Oct 30, as of Nov 12** (Claude, on the branches named; G11, the sheets and G6 are on `main` and live
+since `2950afc`; the submission drafts stay on `submission`, off `main`, because they carry Fred's placeholders):
 
 - [x] **G11, the SI frame** (`.claude/docs/plans/g11-si-frame.md`, its Result; result commit `aa56d50` on
   `g6-fixes`): the word is SI everywhere, never expanded (D67), with a test that bans the older word on the page, the
@@ -125,10 +125,13 @@ call):
   and Astra's read of the sheets (`.claude/docs/reviews/g11-astra-triage.md`, fixed in `b1bd496`).
 - [x] **`npm run sheets`** (D74, merged in `3dd6b55`): the ten sheets print to Letter PDF in `Temp/sheets/`, each held
   to BRIEF 14's page count.
-- [ ] **G6, the look's deferred findings and the 1366 x 640 window** (`.claude/docs/plans/g6-fixes.md`): under way on
-  `g6-fixes`. WP1 is in (`47f7d25`: "Replay the week" (D71), the report's group order (D73), the "Costs before the
-  GM's bonus" row, "Back to your scorecard ↑", the Why optional); the layout package is still running. (Claude builds,
-  Fred playtests and merges)
+- [x] **G6, the look's deferred findings and the 1366 x 640 window** (`.claude/docs/plans/g6-fixes.md`, its Result):
+  done, merged to `main` and deployed (`main` at `2950afc`; Pages run 43291646462 green; the live page's script
+  byte-identical to the local build). WP1 (`47f7d25`): "Replay the week" (D71), the report's group order (D73), the
+  "Costs before the GM's bonus" row, "Back to your scorecard ↑", the Why optional. WP2: one 40 px bar, the rail's
+  labels over their numbers, a meter at the end of its scale in red (D70), the walk block's two groups, 1366 x 640 a
+  supported window (D72). The main thread's runs on the merged tree: 713 tests, lint, build, e2e 18 of 18, perf 0
+  long tasks and 5.1 MB, the pilot 20 of 20, `npm run sheets` ten sheets within their counts.
 - [x] **The submission drafts brought to D67 and D68** (Nov 12, on the `submission` branch): the narrative, the
   video script, the title card and this checklist say SI; the narrative's frame, sheet count, concept check and
   Round 1 match the sheets as they now are.
@@ -190,7 +193,7 @@ on camera.
 | 3:50–4:00 | Title card, repo and game links, credits | Title card |
 
 - [ ] Script and narration (Claude drafts from the PDF's Summary; Fred edits and records). Draft: `docs/submission/video-script.md` (Oct 30, revised Nov 12 to D67 and D68: SI throughout, segment 2's claim scoped to an SI given only a bonus plan, segment 5's Round 1 picks from the team's brief; about 494 words, 3:18 spoken; segments 5 and 6 wait for the evidence); how to record: `docs/submission/video-howto.md`.
-- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own). `npm run record` makes six of the eight (Oct 30, `Temp/video/`; made again Nov 12 after the merge of `g6-fixes`, the same figures, the tagline now "an SI"; once more after G6's layout package lands); 05 and 06 wait for the evidence.
+- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own). `npm run record` makes six of the eight (Oct 30, `Temp/video/`; made again Nov 12 on the page as G6 shipped it, `main` at `2950afc`: the same figures, the tagline now "an SI", the 40 px bar); 05 and 06 wait for the evidence.
 - [ ] Edit, under 4:00 and 300 MB, horizontal. (Fred, or whoever edits; credit them)
 - [ ] Upload to a no-password link; test it in a private window on several kinds of computer (the Mac, a
   Chromebook, a Windows machine, a phone): the rules put that on the team. (Fred)

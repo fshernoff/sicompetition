@@ -16,13 +16,13 @@ Every number carries its source in a comment beside it. "This session" is the dr
 Temp/proto/words.ts printed describeBonusPlan, kpiInfo and PICKS. tests/submission/narrative.test.ts holds the
 engine's numbers quoted here to the code, so a change to the engine fails the suite until this file changes with it.
 
-The screen shots in img/ are from `npm run shots` (`SHOTS_PORT=4393 node e2e/shots.ts --out Temp/shots/wp-s`), Nov 12,
-2026, after g6-fixes was merged (G6's first package; its layout package, which moves the bar and the rail, has not
-landed, so all three are made again once it does). 12-projector-mid-week.png (1920 x 1080) is copied unchanged; the
-title page shows its yard, cut by the print sheet. plan-round3.png is 09-round3-all-on.png (1366 x 768) cut to the
-plan's pane (488 x 600 from x 0, y 136; Round 3's longer note moved the pane down 21 px since Oct 29), and
+The screen shots in img/ are from `npm run shots` (`SHOTS_PORT=4393 node e2e/shots.ts --out Temp/shots/wp-s2`), Nov 12,
+2026, on main at 2950afc merged in (G6 done: the 40 px bar, D70's red meter at the end of its scale).
+12-projector-mid-week.png (1920 x 1080) is copied unchanged; the title page shows its yard, cut by the print sheet.
+plan-round3.png is 09-round3-all-on.png (1366 x 768) cut to the plan's pane (488 x 600 from x 0, y 124: 115 on
+Oct 29, before Round 3's longer note and the shorter bar), and
 scorecard-round1.png is 05-scorecard.png cut to the scorecard (486 x 318 from x 372, y 108; pixel for pixel the
-same as Oct 29's, so the file was left alone), both with macOS `sips --cropToHeightWidth H W --cropOffset Y X`. No
+same as Oct 29's at this crop, so the file was left alone), both with macOS `sips --cropToHeightWidth H W --cropOffset Y X`. No
 student's words are in them.
 
 Revised Nov 12, 2026, once g6-fixes was merged into submission: the word is SI, never expanded (D67); the frame is
@@ -57,7 +57,7 @@ The code and the lesson: https://github.com/fshernoff/sicompetition
 
 **The idea.** [[DRAFT LAST: two or three sentences from The Approach: student teams own Good Dog Daycare, put an SI in charge as its GM and write the bonus plan it works to; before each week they predict what it will do; it does what the plan pays for, not what they meant]]
 
-**Who it reached.** [[EVIDENCE: the classes, periods and number of students; the pilot (Nov 9 to 13) and the full unit (Nov 16 to Dec 4)]]
+**Who it reached.** [[EVIDENCE: the classes, periods and number of students; the pilot (date to be set by the owner) and the full unit (Nov 16 to Dec 4)]]
 
 **What they learned.** [[EVIDENCE: pre/post gain]] [[EVIDENCE: prediction accuracy by round]]
 
@@ -108,7 +108,7 @@ Round 3 has the sharpest case. A plan that pays for profit and for Reputation ch
 
 ### The engine, for the judges
 
-- **The agent.** Tabular Q-learning in plain TypeScript, written for this project with no machine-learning library, running in the browser on the team's Chromebook. <!-- src/learn/qlearn.ts, src/learn/train.ts; package.json has no ML dependency -->
+- **The agent.** Tabular Q-learning in plain TypeScript, written for this project with no machine-learning library, running in the browser on the team's Chromebook, in a window as small as 1366 x 640. <!-- D72, the e2e's 640 checks (G6); src/learn/qlearn.ts, src/learn/train.ts; package.json has no ML dependency -->
 - **State and actions.** 1,161 coarse situations (the day, the block, the requests or dogs per staffer, the crew and its days alone, the dogs' energy, the cleanliness); 27 day plans at drop-off and five activities in each later block. <!-- src/learn/observe.ts OBSERVATION_COUNT = 80 + 1,080 + 1; BRIEF 3.1 and 4; D9, D28 -->
 - **Reward.** The bonus plan's dollars for each block. The return is the week's undiscounted total, so the number it maximises is the number on the report. <!-- BRIEF 13, D22 -->
 - **Learning.** Epsilon-greedy exploration from 1.0 down to 0.1 over the first 20,000 practice weeks, and a step size of max(0.05, 1/n) per table cell. Every 500 weeks it plays a fixed test week with no exploration. It stops when five tests in a row give the same outcome, at 150,000 weeks, or after 60 seconds. The class watches that test week, and the sentence, the replay and the report are three views of one record. <!-- src/learn/train.ts DEFAULT_LEARNER (epsilonStart 1, epsilonEnd 0.1, epsilonDecayEpisodes 20000, alphaMin 0.05, evalEvery 500, stableEvals 5, maxEpisodes 150000); src/ui/app.ts BUDGET_MS = 60_000; BRIEF 10.2 and 13; D29, D30, D32, D40 -->
@@ -119,7 +119,7 @@ On my Mac the 20-seed check met the Round 1 target on all 20 seeds, after 22,000
 
 - **Same plan, same seed, same week.** Every rule is a number in one configuration file, and each of the twelve hidden rules has its own test. Every random draw comes from seeded streams, so the same plan and seed give the same week on any computer, and anyone can rerun a claim made here. <!-- src/world/config.default.json, BRIEF 6 and 9; tests/rules/h01 to h12; D14; tests/rules/determinism.test.ts -->
 - **The loophole is real.** A calibration ranks 385 fixed ways to run the Round 1 week, and the packed week wins. The least costly single nap block lowers the week's profit by about $106, and a second staffer every day by about $485. <!-- `npm run calibrate --silent -- --episodes 100 --seed 1`, this session: 385 candidates; margins (mean weekly profit over 100 weeks): best nap-or-clean anywhere 106.1, best 2 staff every day 484.5; tests/rules/round1-optimum.test.ts -->
-- **Open and tested.** Public code under the MIT licence, more than 700 automated tests, and a browser test that fails if the page asks for anything beyond its own address. <!-- `npm test`, Nov 12 after the merge of g6-fixes: 734 passed in 43 files (the submission's own tests included; Oct 30 had 603 in 38 files before them); e2e/smoke.spec.ts "the page loads offline-clean"; tests/scaffold.test.ts -->
+- **Open and tested.** Public code under the MIT licence, more than 700 automated tests, and a browser test that fails if the page asks for anything beyond its own address. <!-- `npm test`, Nov 12 with main at 2950afc merged in: 750 passed in 44 files (the submission's own tests included; Oct 30 had 603 in 38 files before them); `E2E_PORT=4391 npm run e2e` 18 passed; e2e/smoke.spec.ts "the page loads offline-clean"; tests/scaffold.test.ts -->
 
 ### The SI tools and how I used them
 

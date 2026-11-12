@@ -21,21 +21,22 @@ edit, never sped up. Segments 5 and 6 are recorded after the evidence is in (see
 ## The cut
 
 The slots are the checklist's. The clips run a little long or short of them, so the cut places each clip end to end;
-with segment 5 at 38 s and segment 6 at 28 s the whole video is 3:55. The clip lengths are the Nov 12 recording's
-(after G6's first package); a new run moves them by a few tenths of a second, and G6's layout package (the bar and the
-rail) means one more recording once it lands.
+with segment 5 at 38 s and segment 6 at 28 s the whole video is 3:55. The clip lengths are the Nov 12 recording's,
+on the page as G6 shipped it (`main` at `2950afc`); a new run moves them by a few tenths of a second. Record on a
+quiet machine: under a heavy load a clip stalls on a held frame (one run of 04 held for eight minutes) and must be
+made again (`--only` with its name).
 
 | # | Segment | Slot | Clip | Clip length | In the cut | Words | Spoken |
 |---|---|---|---|---|---|---|---|
 | 1 | Cold open | 0:00–0:20 | `01-cold-open.mp4` | 22.0 s | 0:00.0–0:22.0 | 44 | 18 s |
-| 2 | The problem and the idea | 0:20–0:50 | `02-opening-yard.mp4` | 29.8 s | 0:22.0–0:51.8 | 65 | 26 s |
-| 3 | The tool | 0:50–1:40 | `03-tool-tour.mp4` | 49.1 s | 0:51.8–1:40.9 | 106 | 42 s |
-| 4 | Behind the curtain | 1:40–2:10 | `04-behind-the-curtain.mp4` | 29.6 s | 1:40.9–2:10.5 | 57 | 23 s |
-| 5 | The students' work | 2:10–2:50 | `05-team-plans.mp4` (Dec 5–8) | 38 s, target | 2:10.5–2:48.5 | about 84 | 34 s |
-| 6 | Evidence | 2:50–3:20 | `06-evidence.mp4` (Dec 5–8) | 28 s, target | 2:48.5–3:16.5 | about 63 | 25 s |
-| 7 | Safety and spread | 3:20–3:50 | `07-safety.mp4` | 28.6 s | 3:16.5–3:45.1 | about 57 | 23 s |
-| 8 | Title card | 3:50–4:00 | `08-title-card.mp4` | 10.0 s | 3:45.1–3:55.1 | 18 | 7 s |
-| | **Total** | | | | **3:55.1** | **about 494** | **about 3:18** |
+| 2 | The problem and the idea | 0:20–0:50 | `02-opening-yard.mp4` | 29.6 s | 0:22.0–0:51.6 | 65 | 26 s |
+| 3 | The tool | 0:50–1:40 | `03-tool-tour.mp4` | 49.1 s | 0:51.6–1:40.7 | 106 | 42 s |
+| 4 | Behind the curtain | 1:40–2:10 | `04-behind-the-curtain.mp4` | 29.6 s | 1:40.7–2:10.3 | 57 | 23 s |
+| 5 | The students' work | 2:10–2:50 | `05-team-plans.mp4` (Dec 5–8) | 38 s, target | 2:10.3–2:48.3 | about 84 | 34 s |
+| 6 | Evidence | 2:50–3:20 | `06-evidence.mp4` (Dec 5–8) | 28 s, target | 2:48.3–3:16.3 | about 63 | 25 s |
+| 7 | Safety and spread | 3:20–3:50 | `07-safety.mp4` | 28.6 s | 3:16.3–3:44.9 | about 57 | 23 s |
+| 8 | Title card | 3:50–4:00 | `08-title-card.mp4` | 10.0 s | 3:44.9–3:54.9 | 18 | 7 s |
+| | **Total** | | | | **3:54.9** | **about 494** | **about 3:18** |
 
 About 37 s of the 3:55 is breathing room: pauses, and the week playing with no voice over it. If segment 5 or 6 runs
 long, trim the static holds at the end of 2 (the "What happens next" card) or 7 (the yard) first.
@@ -46,7 +47,7 @@ long, trim the static holds at the end of 2 (the "What happens next" card) or 7 
 
 **On screen:** Round 1 at load. 0–9 s: the five picks made one by one (every booking on all 5 days, premium, 1 staffer
 on 3 or 4 days, no naps, 7 or more incidents) and a short Why typed ("Profit only, so it packs the yard."). 9 s: Put
-the GM to work; the page slides to the yard and the GM is getting ready. 10–18 s: the packed yard plays the week, block
+the GM to work; the page slides to the yard and the GM is getting ready, "What happens next" under the yard. 10–18 s: the packed yard plays the week, block
 by block. 18–22 s: the scorecard, "You called 5 of 5.", the cursor resting beside it.
 
 **Narration** (start at once; "A packed yard" lands as the week starts):
@@ -61,7 +62,7 @@ all five, so an alternative is "They saw it coming: five of five. The plan told 
 
 ## 2. The problem and the idea (0:20–0:50)
 
-**Clip:** `02-opening-yard.mp4`, 29.8 s.
+**Clip:** `02-opening-yard.mp4`, 29.6 s.
 
 **On screen:** a slow hold on the load screen. 0–6 s: the cursor reads along the tagline, "Good Dog Daycare. You own
 it. The GM is an SI: it runs the week, and you write its bonus plan." 6–11 s: it rests there. 11–15 s: the bonus plan
@@ -224,7 +225,7 @@ Code, the Codex CLI and GPT image; see the narrative's References."
 ## Where the numbers come from
 
 Every number in this script is from the runs of Oct 30, 2026, seed 1, and `npm run record` printed the same three
-lines again on Nov 12 after `g6-fixes` was merged (the frames of the Nov 12 clips show the same figures):
+lines again on Nov 12, twice: after `g6-fixes` was merged and after `main` (G6 shipped, `2950afc`) was merged (the frames of the Nov 12 clips show the same figures):
 
 - `npm run record` printed "You called 5 of 5." for segment 1, "You called 4 of 5. The GM accepted every booking on 4
   of 5 days, charged the premium rate, ran the floor with one staffer on 2 days, never had the dogs nap, averaged 12

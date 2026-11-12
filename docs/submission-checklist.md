@@ -111,19 +111,49 @@ appears only as anonymous text or as a team's exported plans replayed on screen 
   - [x] The pilot notes sheet: `pilot-notes.md` (the wait per team, reading the report cold, confusions, words,
     timing, anything broken, one line a student said).
 
-## 1. The pilot, Nov 9 to 13 (one class, two periods)
+**Done since Oct 30, as of Nov 12** (Claude, on the branches named; none is merged to `main` yet, which is Fred's
+call):
 
-- [ ] Concept check, pre (15 min, alone). (Fred)
-- [ ] Round 1 on the smartboard with the class's five picks; teams' runs; exports into the folders. (Fred)
-- [ ] Pilot notes filled in. (Fred)
-- [ ] **G6**: a plan from the pilot notes, fixes built, tested, merged before Nov 16. (Claude, Fred gates)
-- [ ] Record what changed because of the pilot (it is the Process and Learning evidence and a PDF paragraph). (Claude
-  drafts from G6's plan result)
+- [x] **G11, the SI frame** (`.claude/docs/plans/g11-si-frame.md`, its Result; result commit `aa56d50` on
+  `g6-fixes`): the word is SI everywhere, never expanded (D67), with a test that bans the older word on the page, the
+  sheets and, since Nov 12, the submission's own files (`tests/ui/bans.ts`, `tests/submission/words.test.ts`); the unit
+  teaches managing an SI, every claim scoped to an SI given only a bonus plan, like this GM (D68); the rules stand after
+  the balance lab (D69, `.claude/docs/reviews/g11-balance-lab.md`); a tenth sheet, the teacher's key
+  (`docs/lesson/teacher-key.md`); the concept check's new form (five questions about an SI in charge, three about
+  people); Round 1 as one smartboard run, each team's picks on its paper brief.
+- [x] **G11's reviews**: the independent review and its second round (`.claude/docs/reviews/g11-review-triage.md`),
+  and Astra's read of the sheets (`.claude/docs/reviews/g11-astra-triage.md`, fixed in `b1bd496`).
+- [x] **`npm run sheets`** (D74, merged in `3dd6b55`): the ten sheets print to Letter PDF in `Temp/sheets/`, each held
+  to BRIEF 14's page count.
+- [ ] **G6, the look's deferred findings and the 1366 x 640 window** (`.claude/docs/plans/g6-fixes.md`): under way on
+  `g6-fixes`. WP1 is in (`47f7d25`: "Replay the week" (D71), the report's group order (D73), the "Costs before the
+  GM's bonus" row, "Back to your scorecard ↑", the Why optional); the layout package is still running. (Claude builds,
+  Fred playtests and merges)
+- [x] **The submission drafts brought to D67 and D68** (Nov 12, on the `submission` branch): the narrative, the
+  video script, the title card and this checklist say SI; the narrative's frame, sheet count, concept check and
+  Round 1 match the sheets as they now are.
+
+## 1. The pilot (one class, two periods)
+
+Planned for Nov 9 to 13. **Not run as of Nov 12; the owner sets the new date.** (The G6 plan, Nov 12: the pilot notes are
+still the blank template.)
+
+- [ ] Concept check, pre (15 min, alone). Not run as of Nov 12. (Fred)
+- [ ] Round 1 as one smartboard run: each team circles its own five picks on its brief, the class's picks go on the
+  page, each team marks its picks called or missed; then the teams' own runs; exports into the folders. Not run as of
+  Nov 12. (Fred)
+- [ ] Pilot notes filled in. Not run as of Nov 12. (Fred)
+- [ ] **The pilot's fixes**: a plan from the pilot notes, fixes built, tested, merged before the full unit. Not run
+  as of Nov 12. (G6 became the look's deferred findings and the 640 window, above; the pilot's fixes are a later
+  group.) (Claude, Fred gates)
+- [ ] Record what changed because of the pilot (it is the Process and Learning evidence and a PDF paragraph). Not
+  run as of Nov 12. (Claude drafts from that group's plan result)
 
 ## 2. The full unit, Nov 16 to Dec 4 (8 periods)
 
 - [ ] Concept check pre (period 1) and post (period 8), same sheet, same conditions; scored with the key. (Fred)
-- [ ] Every team's exports, Rounds 1 to 3, in the folders. (Fred)
+- [ ] The class's Round 1 file and every team's Round 1 brief (its own picks, marked called or missed); every team's
+  exports for Rounds 2 and 3; all in the folders. (Fred)
 - [ ] Mapping tables (period 6), board memos (period 7), exit tickets (period 8), scanned or typed, by team code.
   (Fred)
 - [ ] Two or three student quotes chosen for the PDF and the video (memos, exit tickets), credited by team code only,
@@ -134,7 +164,10 @@ appears only as anonymous text or as a team's exported plans replayed on screen 
 - [ ] A script that reads the export folders and the concept-check sheet and prints, with no student identifier:
   - [ ] pre/post: class mean, the gain, and the share scoring 2 on question 5 (predicts a gaming behaviour), before
     and after;
-  - [ ] prediction accuracy by round: the five picks called per team per round ("called N of 5"), the mean per round;
+  - [ ] the two concept-check forms apart, if a class sat the earlier one as its pre-check (the score sheet's
+    `form` column);
+  - [ ] prediction accuracy by round: the five picks called per team per round ("called N of 5"), the mean per round
+    (Round 1 from the teams' briefs, Rounds 2 and 3 from the exports);
   - [ ] how bonus plans moved from one measure to several (measures on, by round);
   - [ ] one or two figures (pre/post, accuracy by round) at print quality.
 - [ ] The numbers checked by Fred against the raw sheets.
@@ -156,8 +189,8 @@ on camera.
 | 3:20–3:50 | Safety and spread: no data, no accounts, one URL, any teacher; what changes for regionals | Screen recording, Fred's voice |
 | 3:50–4:00 | Title card, repo and game links, credits | Title card |
 
-- [ ] Script and narration (Claude drafts from the PDF's Summary; Fred edits and records). Draft: `docs/submission/video-script.md` (Oct 30; about 489 words, 3:16 spoken; segments 5 and 6 wait for the evidence); how to record: `docs/submission/video-howto.md`.
-- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own). `npm run record` makes six of the eight (Oct 30, `Temp/video/`); 05 and 06 wait for the evidence.
+- [ ] Script and narration (Claude drafts from the PDF's Summary; Fred edits and records). Draft: `docs/submission/video-script.md` (Oct 30, revised Nov 12 to D67 and D68: SI throughout, segment 2's claim scoped to an SI given only a bonus plan, segment 5's Round 1 picks from the team's brief; about 494 words, 3:18 spoken; segments 5 and 6 wait for the evidence); how to record: `docs/submission/video-howto.md`.
+- [ ] Screen recordings at 1080p (Claude can produce them headless; Fred can record his own). `npm run record` makes six of the eight (Oct 30, `Temp/video/`; made again Nov 12 after the merge of `g6-fixes`, the same figures, the tagline now "an SI"; once more after G6's layout package lands); 05 and 06 wait for the evidence.
 - [ ] Edit, under 4:00 and 300 MB, horizontal. (Fred, or whoever edits; credit them)
 - [ ] Upload to a no-password link; test it in a private window on several kinds of computer (the Mac, a
   Chromebook, a Windows machine, a phone): the rules put that on the team. (Fred)
@@ -194,7 +227,7 @@ a written gate and kept the rules (D69, `.claude/docs/reviews/g11-balance-lab.md
 the lab found (plans that pay for reputation all walk dogs for photos while dogs go home sick) became the Round 3
 teaching point.
 
-- [ ] Draft, then Fred's edit; every number traced to section 3's output. (Claude, Fred) The data-free sections are drafted (Oct 30, `docs/submission/narrative.md`; `npm run submission:pdf` builds `Temp/submission/narrative.pdf`, 10 of 11 pages, every rule checked; Fred's placeholders are highlighted).
+- [ ] Draft, then Fred's edit; every number traced to section 3's output. (Claude, Fred) The data-free sections are drafted (Oct 30, `docs/submission/narrative.md`; `npm run submission:pdf` builds `Temp/submission/narrative.pdf`, 10 of 11 pages, every rule checked; Fred's placeholders are highlighted). Revised Nov 12 to D67 and D68 and the sheets as they now are: still 10 of 11 pages, 48 placeholders open (FRED 33, EVIDENCE 12, DRAFT LAST 2, VIDEO URL 1). The draft already fills 10 pages while Learning Achievements is still a skeleton, so something must be cut when the evidence comes in; The Approach (pages 3 to 6) is the longest.
 - [ ] 12-point or larger, 10 pages plus the title page, under 30 MB, sections in the required order, the school on the
   title page. (Claude checks the file; Fred approves)
 - [ ] Sources opened by Fred before they are cited. (Fred)
@@ -213,13 +246,14 @@ teaching point.
 | Project narrative | The PDF, under 30 MB; past 11 pages the portal **deletes** the extra pages, so the count is checked before upload |
 | Certification | Original, made for the Challenge after Aug 1, 2026; "All SI tools or technologies used are identified and credited. All research and artifacts (maps, photos, etc.) are identified and credited." The PDF's References and the art provenance must make that true |
 
-Short description draft (466 characters; once section 3 has run, swap one sentence for the headline result):
+Short description draft (483 characters, revised Nov 12 to D68: the claim is about an SI given only the plan, and the
+lesson is managing it; once section 3 has run, swap one sentence for the headline result):
 
-> Reward the Pack is a free browser game for AP Business. Student teams own a dog daycare, put an SI general manager
-> in charge and write its bonus plan. Before each week they predict what the GM will do; the SI then chases exactly
-> what the plan pays for, not what the team meant, and a scorecard shows which predictions they called. Over three
-> rounds students learn to design incentives for SI and for people. No logins, no student data: one link any teacher
-> can open.
+> Reward the Pack is a free browser game for AP Business. Student teams own a dog daycare, put an SI in charge as its
+> general manager and write its bonus plan, the only instruction it gets. Before each week they predict what the GM
+> will do; given only the plan, it chases what the plan pays for, not what the team meant, and a scorecard shows which
+> predictions they called. Students learn what managing an SI asks of an owner. No logins, no student data: one link
+> any teacher can open.
 
 - [ ] Title and short description entered, the description edited and approved by Fred. (Claude drafted; Fred)
 

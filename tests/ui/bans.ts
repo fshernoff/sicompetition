@@ -6,7 +6,7 @@ export const AI_WORDS: readonly RegExp[] = [/\bAIs?\b/i, /\bA\.I\b/i, /\bartific
 
 /** What may keep the word: titles of cited works (and the address that carries one) and company or product names, as published (D67). Nothing else. */
 export const AI_ALLOWED: readonly RegExp[] = [
-  /Concrete Problems in AI Safety/g,
+  /Concrete Problems in AI Safety/gi, // any case: a reference list may set the title in sentence case (the narrative's APA list)
   /the flip side of AI ingenuity/gi,
   /specification-gaming-the-flip-side-of-ai-ingenuity/g,
   /\bOpenAI\b/g,

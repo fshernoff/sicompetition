@@ -23,6 +23,13 @@ describe('the video', () => {
     }
   });
 
+  it("the title card's tagline is the page's, word for word (D67)", () => {
+    const tagline = (html: string): string => html.match(/class="tagline">([^<]*)</)?.[1] ?? '';
+    const page = tagline(readFileSync('index.html', 'utf8'));
+    expect(page).not.toBe('');
+    expect(tagline(readFileSync('docs/submission/title-card.html', 'utf8'))).toBe(page);
+  });
+
   it('the recording cursor is the recorder\'s, never the page\'s', () => {
     const recorder = readFileSync('e2e/record.ts', 'utf8');
     expect(recorder).toContain('addInitScript');

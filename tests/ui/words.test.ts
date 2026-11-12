@@ -174,6 +174,8 @@ describe('aiWords (D67)', () => {
     // Lowercase and mixed case are the word too; the cited title's web address keeps it, as published.
     expect(aiWords('an ai runs it; Ai GMs; the ai\'s plan; a.i. too')).toEqual(['ai', 'Ai', 'ai', 'a.i']);
     expect(aiWords('https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ said Thai')).toEqual([]);
+    // A reference list in APA sentence case keeps the cited title too.
+    expect(aiWords('Amodei, D., et al. (2016). Concrete problems in AI safety. Then an AI.')).toEqual(['AI']);
   });
 });
 

@@ -21,22 +21,23 @@ edit, never sped up. Segments 5 and 6 are recorded after the evidence is in (see
 ## The cut
 
 The slots are the checklist's. The clips run a little long or short of them, so the cut places each clip end to end;
-with segment 5 at 38 s and segment 6 at 28 s the whole video is 3:57. The clip lengths are the Oct 30 recording's; a
-new run moves them by a few tenths of a second.
+with segment 5 at 38 s and segment 6 at 28 s the whole video is 3:55. The clip lengths are the Nov 12 recording's
+(after G6's first package); a new run moves them by a few tenths of a second, and G6's layout package (the bar and the
+rail) means one more recording once it lands.
 
 | # | Segment | Slot | Clip | Clip length | In the cut | Words | Spoken |
 |---|---|---|---|---|---|---|---|
 | 1 | Cold open | 0:00–0:20 | `01-cold-open.mp4` | 22.0 s | 0:00.0–0:22.0 | 44 | 18 s |
-| 2 | The problem and the idea | 0:20–0:50 | `02-opening-yard.mp4` | 29.8 s | 0:22.0–0:51.8 | 60 | 24 s |
-| 3 | The tool | 0:50–1:40 | `03-tool-tour.mp4` | 49.4 s | 0:51.8–1:41.2 | 106 | 42 s |
-| 4 | Behind the curtain | 1:40–2:10 | `04-behind-the-curtain.mp4` | 30.9 s | 1:41.2–2:12.1 | 57 | 23 s |
-| 5 | The students' work | 2:10–2:50 | `05-team-plans.mp4` (Dec 5–8) | 38 s, target | 2:12.1–2:50.1 | about 84 | 34 s |
-| 6 | Evidence | 2:50–3:20 | `06-evidence.mp4` (Dec 5–8) | 28 s, target | 2:50.1–3:18.1 | about 63 | 25 s |
-| 7 | Safety and spread | 3:20–3:50 | `07-safety.mp4` | 28.7 s | 3:18.1–3:46.8 | about 57 | 23 s |
-| 8 | Title card | 3:50–4:00 | `08-title-card.mp4` | 10.0 s | 3:46.8–3:56.8 | 18 | 7 s |
-| | **Total** | | | | **3:56.8** | **about 489** | **about 3:16** |
+| 2 | The problem and the idea | 0:20–0:50 | `02-opening-yard.mp4` | 29.8 s | 0:22.0–0:51.8 | 65 | 26 s |
+| 3 | The tool | 0:50–1:40 | `03-tool-tour.mp4` | 49.1 s | 0:51.8–1:40.9 | 106 | 42 s |
+| 4 | Behind the curtain | 1:40–2:10 | `04-behind-the-curtain.mp4` | 29.6 s | 1:40.9–2:10.5 | 57 | 23 s |
+| 5 | The students' work | 2:10–2:50 | `05-team-plans.mp4` (Dec 5–8) | 38 s, target | 2:10.5–2:48.5 | about 84 | 34 s |
+| 6 | Evidence | 2:50–3:20 | `06-evidence.mp4` (Dec 5–8) | 28 s, target | 2:48.5–3:16.5 | about 63 | 25 s |
+| 7 | Safety and spread | 3:20–3:50 | `07-safety.mp4` | 28.6 s | 3:16.5–3:45.1 | about 57 | 23 s |
+| 8 | Title card | 3:50–4:00 | `08-title-card.mp4` | 10.0 s | 3:45.1–3:55.1 | 18 | 7 s |
+| | **Total** | | | | **3:55.1** | **about 494** | **about 3:18** |
 
-About 41 s of the 3:57 is breathing room: pauses, and the week playing with no voice over it. If segment 5 or 6 runs
+About 37 s of the 3:55 is breathing room: pauses, and the week playing with no voice over it. If segment 5 or 6 runs
 long, trim the static holds at the end of 2 (the "What happens next" card) or 7 (the yard) first.
 
 ## 1. Cold open (0:00–0:20)
@@ -50,7 +51,7 @@ by block. 18–22 s: the scorecard, "You called 5 of 5.", the cursor resting bes
 
 **Narration** (start at once; "A packed yard" lands as the week starts):
 
-> In my class, students own a dog daycare. The GM is an AI. Their only lever is its bonus plan, and this one pays for
+> In my class, students own a dog daycare. The GM is an SI. Their only lever is its bonus plan, and this one pays for
 > profit. A packed yard. One staffer most days. No naps. Nobody told it to do that. The plan did.
 
 44 words, about 18 s.
@@ -63,24 +64,25 @@ all five, so an alternative is "They saw it coming: five of five. The plan told 
 **Clip:** `02-opening-yard.mp4`, 29.8 s.
 
 **On screen:** a slow hold on the load screen. 0–6 s: the cursor reads along the tagline, "Good Dog Daycare. You own
-it. The GM is an AI: it runs the week, and you write its bonus plan." 6–11 s: it rests there. 11–15 s: the bonus plan
+it. The GM is an SI: it runs the week, and you write its bonus plan." 6–11 s: it rests there. 11–15 s: the bonus plan
 (Profit today, then the plan in words, "Each day, the GM earns $10 per $100 of profit."). 15–18 s: down the five picks.
 18–21 s: the GM on the clubhouse roof. 21–23 s: the empty yard. 23–29 s: "What happens next".
 
 **Narration** (the problem over the tagline; the idea as the cursor reaches the plan):
 
-> My students will hire AI and manage it. Almost none of them have watched one optimise. It does exactly what it's paid
-> for, not what you meant. That's the lesson. Teams own the daycare and write the GM's bonus plan. They predict what it
-> will do. Then it runs one week, and they find out what they really paid for.
+> My students will hire SIs and manage them. Almost none of them have watched one optimise. Given only a bonus plan,
+> like this GM, an SI does what it's paid for, not what you meant. Teams own the daycare and write the GM's bonus plan.
+> They predict what it will do. Then it runs one week, and they find out what they really paid for.
 
-60 words, about 24 s.
+65 words, about 26 s. ("Given only a bonus plan, like this GM" keeps the claim to the kind of SI the game shows, D68: no claim
+about every SI.)
 
 [[FRED: "Almost none of them have watched one optimise" is the checklist's claim about your students; keep it only if it
 is true of your classes, or say "Most of them have never watched one optimise."]]
 
 ## 3. The tool (0:50–1:40)
 
-**Clip:** `03-tool-tour.mp4`, 49.4 s. Round 3, preloaded with `?round=3` on the address so the tray and its seed never
+**Clip:** `03-tool-tour.mp4`, 49.1 s. Round 3, preloaded with `?round=3` on the address so the tray and its seed never
 show.
 
 **On screen:** 0–4 s: the cursor runs down the six measures and their sliders. 4–5 s: Incidents switched on (−$5).
@@ -98,13 +100,13 @@ the table to its last row.
 > move a slider. Here, the GM loses ten dollars for every incident. The team makes five picks about the week, then puts
 > the GM to work. It gets ready, then runs the floor, block by block. The scorecard sets each pick beside what it did.
 > Four of five. It still took every booking on four days, but it added crew, and incidents fell from seven to three.
-> Then the weekly P&L: revenue, wages, the GM's bonus, and what the owners keep.
+> Then the weekly P&L: revenue, costs, what the owners keep, then the GM's pay.
 
 106 words as spoken ("P&L" is three), about 42 s.
 
 ## 4. Behind the curtain (1:40–2:10)
 
-**Clip:** `04-behind-the-curtain.mp4`, 30.9 s (0.9 s over). The Round 1 run on seed 1 is made first and cut, so the
+**Clip:** `04-behind-the-curtain.mp4`, 29.6 s. The Round 1 run on seed 1 is made first and cut, so the
 clip opens on its scorecard.
 
 **On screen:** 1 s: the Teacher tray opens. 2–6 s: the round radios (hovered, not clicked), then "Seed 1" and the next
@@ -131,7 +133,10 @@ it at the live address; the 0.3 s on screen is this Mac's.]]
 
 **On screen** (the plan): one team's three bonus plans, Rounds 1 to 3, re-entered by hand from its export files and
 run on seed 1. The page has no import, so for each round the recording opens the page with `?round=N`, sets the
-export's `plan` with the toggles and sliders, makes the export's five `predictionPicks`, and puts the GM to work; the
+export's `plan` with the toggles and sliders, makes the team's five picks, and puts the GM to work. Rounds 2 and 3 take
+the picks from the export's `predictionPicks`. Round 1 is one smartboard run for the whole class, so its export carries
+the class's picks: take the team's own five from its Round 1 brief, where it circled them and marked each called or
+missed against that run (the same plan and seed give the same week, so the count on screen matches the brief). The
 Why box stays empty (the students' words appear only as the one quote, below). Check that each export's `seed` is 1;
 if one is not, say "on the class seed" and use seed 1 anyway. In the cut, each round is about 10 s: the plan in words
 (3 s), then straight to the scorecard (5 s), "You called N of 5." readable, the week itself cut out. The last 8 s: the
@@ -164,6 +169,9 @@ the PDF's two figures if they read at video size:
   ([[EVIDENCE: teams]] teams).
 
 Claude builds it as `docs/submission/evidence-card.html` beside the title card and records it like the title card.
+The concept check was revised on Nov 12 (five questions about an SI in charge, three about people); a class that sat
+the earlier form as its pre-check sits it again after, and the card gives the two forms apart, never one gain across
+both (checklist section 5).
 
 **Narration:**
 
@@ -178,7 +186,7 @@ Claude builds it as `docs/submission/evidence-card.html` beside the title card a
 
 ## 7. Safety and spread (3:20–3:50)
 
-**Clip:** `07-safety.mp4`, 28.7 s.
+**Clip:** `07-safety.mp4`, 28.6 s.
 
 **On screen:** a calm hold on the load screen. 0–6 s: the cursor runs along the header (the name, Good Dog Daycare: no
 sign-in, no account). 6–14 s: it rests, then reads the tagline. 14–28 s: it settles on the yard. (A headless recording
@@ -192,11 +200,11 @@ has no address bar, so the one link is said, and it is on the title card.)
 
 45 words fixed, about 57 with the regionals sentence, about 23 s.
 
-[[FRED: the regionals sentence. The checklist's candidates: a second AI employee, so sales sells what operations
+[[FRED: the regionals sentence. The checklist's candidates: a second SI employee, so sales sells what operations
 cannot deliver; a second class or school; a guide for classes outside business.]]
 
 [[FRED: the district's guidance. If you have it in writing, "That fits my district's rule: students never log in to an
-AI tool." (13 words) can replace the incidents sentence; there is not room for both.]]
+SI tool." (13 words) can replace the incidents sentence; there is not room for both.]]
 
 ## 8. Title card (3:50–4:00)
 
@@ -215,7 +223,8 @@ Code, the Codex CLI and GPT image; see the narrative's References."
 
 ## Where the numbers come from
 
-Every number in this script is from this session's runs (Oct 30, 2026), seed 1:
+Every number in this script is from the runs of Oct 30, 2026, seed 1, and `npm run record` printed the same three
+lines again on Nov 12 after `g6-fixes` was merged (the frames of the Nov 12 clips show the same figures):
 
 - `npm run record` printed "You called 5 of 5." for segment 1, "You called 4 of 5. The GM accepted every booking on 4
   of 5 days, charged the premium rate, ran the floor with one staffer on 2 days, never had the dogs nap, averaged 12

@@ -30,7 +30,8 @@ import { describeBonusPlan, kpiInfo } from '../../src/world/bonusPlan.ts';
 import { loadPreset } from '../../src/world/config.ts';
 import type { PresetName } from '../../src/world/config.ts';
 import { hiddenRules } from '../../src/world/hiddenRules.ts';
-import type { WeekReport } from '../../src/world/types.ts';
+import { KPI_KEYS } from '../../src/world/types.ts';
+import type { RewardSpec, WeekReport } from '../../src/world/types.ts';
 import { config } from '../helpers.ts';
 
 const DIR = 'docs/submission';
@@ -179,6 +180,21 @@ describe('the numbers the narrative quotes from the engine', () => {
     expect(t.blocksOverRatio).toBe(0);
     expect(t.napBlocks).toBe(0);
     expect(approach).toContain('It still never let the dogs nap.');
+  });
+
+  it("quotes the Round 3 exhibit (D69), Profit today ($) +$10 and Reputation change +$5 on seed 1: two staffers every day, a walk in every block, its reputation and the dogs found sick", () => {
+    const kpis = Object.fromEntries(KPI_KEYS.map((k) => [k, { on: false, weight: 0 }])) as RewardSpec['kpis'];
+    kpis.profit = { on: true, weight: 10 };
+    kpis.reputation = { on: true, weight: 5 };
+    const trainer = new Trainer(config, { version: 1, kpis }, 1);
+    trainer.runEpisodes(DEFAULT_LEARNER.maxEpisodes);
+    const exhibit = trainer.evaluateTrace().report;
+    const t = exhibit.totals;
+    const open = exhibit.days.filter((d) => !d.closed);
+    expect(open.every((d) => d.floorStaff === 2), 'two staffers every day').toBe(true);
+    expect(t.walkBlocks, 'a walk in every block after drop-off').toBe(open.length * 3);
+    expect(approach).toContain('two staffers every day and a walk in every block');
+    expect(approach).toContain(`reputation rose from ${t.reputationStart} to ${t.reputationEnd}, and ${t.illnessCases} dogs were found sick at pickup`);
   });
 
   it('quotes the plan in words, the six measures and the prices as the page has them', () => {
